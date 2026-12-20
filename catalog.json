@@ -1,6 +1,6 @@
 {
  "repo": "2d-assets",
- "packs": 1101,
+ "packs": 1102,
  "assets": [
   {
    "id": "abstract-platformer",
@@ -1063,6 +1063,29 @@
    "credit": "Kenney",
    "source_page": "https://kenney.nl/assets/splat-pack",
    "path": "effects/splat-pack"
+  },
+  {
+   "id": "0x72-dungeon-tileset-ii",
+   "title": "16x16 DungeonTileset II",
+   "genre": "fantasy",
+   "genres": [
+    "fantasy",
+    "characters",
+    "tiles-terrain"
+   ],
+   "tags": [
+    "dungeon",
+    "pixel",
+    "16x16",
+    "enemy",
+    "hero",
+    "animated",
+    "tileset"
+   ],
+   "license": "CC0-1.0",
+   "credit": "0x72",
+   "source_page": "https://0x72.itch.io/dungeontileset-ii",
+   "path": "fantasy/0x72-dungeon-tileset-ii"
   },
   {
    "id": "1-bit-pack",

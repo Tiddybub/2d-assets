@@ -1,6 +1,6 @@
 # 2d-assets
 
-A curated, ready-to-use library of **1101 free asset packs** - 2D sprites, tilesets and UI.
+A curated, ready-to-use library of **1102 free asset packs** - 2D sprites, tilesets and UI.
 
 **Every asset here is CC0 (public domain equivalent):** free for commercial use, no attribution required, no license tracking needed. Nothing in this repo has usage restrictions.
 
@@ -12,7 +12,7 @@ Assets are sorted into genre folders. Each pack folder holds the original files 
 |---|---|---|
 | [`characters/`](characters/) | 29 | player sprites, enemies, animals, NPCs |
 | [`effects/`](effects/) | 21 | particles, explosions, VFX |
-| [`fantasy/`](fantasy/) | 248 | RPG, medieval, dungeon, roguelike, pirate |
+| [`fantasy/`](fantasy/) | 249 | RPG, medieval, dungeon, roguelike, pirate |
 | [`misc/`](misc/) | 96 | everything else |
 | [`modern-urban/`](modern-urban/) | 18 | city, town, buildings, roads, furniture |
 | [`nature/`](nature/) | 19 | trees, terrain, rocks, farm, landscape |
@@ -86,6 +86,7 @@ Assets are sorted into genre folders. Each pack folder holds the original files 
 - [`1-bit-pack/`](fantasy/1-bit-pack/) - **1-Bit Pack** ([source](https://kenney.nl/assets/1-bit-pack)) - 1-bit, pixel, roguelike, rpg
 - [`oga-10-8bit-coin-sounds/`](fantasy/oga-10-8bit-coin-sounds/) - **10 8bit coin sounds** ([source](https://opengameart.org/content/10-8bit-coin-sounds)) - coin, bling, 8-bit, pickup, Puzzle, RPG
 - [`oga-15-minute-character-sprite/`](fantasy/oga-15-minute-character-sprite/) - **15 minute character sprite** ([source](https://opengameart.org/content/15-minute-character-sprite)) - Weekly Challenge, Fifteen Minutes, gentleman, sidescroller, monocle, green coat
+- [`0x72-dungeon-tileset-ii/`](fantasy/0x72-dungeon-tileset-ii/) - **16x16 DungeonTileset II** ([source](https://0x72.itch.io/dungeontileset-ii)) - dungeon, pixel, 16x16, enemy, hero, animated
 - [`oga-16x16-tiles/`](fantasy/oga-16x16-tiles/) - **16x16 Tiles** ([source](https://opengameart.org/content/16x16-tiles)) - tiles, tile, 16x16, top down, Top-down, topdown
 - [`oga-16x16-tileset-water-grass-and-sand/`](fantasy/oga-16x16-tileset-water-grass-and-sand/) - **16x16 tileset: water, grass and sand** ([source](https://opengameart.org/content/16x16-tileset-water-grass-and-sand)) - sand, water, grass, 16x16, Terrain, tile
 - [`oga-25-tartan-patterns/`](fantasy/oga-25-tartan-patterns/) - **25 tartan patterns** ([source](https://opengameart.org/content/25-tartan-patterns)) - pattern, cloth, clan, tartan, fabric, scotland
